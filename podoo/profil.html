@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pembuat - Harmoni Musik</title>
+    <style>
+        /* Gaya Umum */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 5px solid #ff6b6b;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #333;
+            padding: 15px 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #ff6b6b;
+        }
+        
+        main {
+            padding: 40px 0;
+        }
+        
+        .profile-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .profile-header h2 {
+            color: #2575fc;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+        
+        .profile-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #2575fc;
+            margin-bottom: 25px;
+        }
+        
+        .profile-info {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .profile-info h3 {
+            color: #2575fc;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .profile-details {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .detail-item {
+            display: flex;
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+        }
+        
+        .detail-label {
+            font-weight: bold;
+            min-width: 120px;
+            color: #2575fc;
+        }
+        
+        .bio {
+            margin: 30px 0;
+            text-align: justify;
+            line-height: 1.8;
+        }
+        
+        .social-links-profile {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .social-links-profile a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #2575fc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-links-profile a:hover {
+            background-color: #6a11cb;
+        }
+        
+        .skills {
+            width: 100%;
+            margin-top: 40px;
+        }
+        
+        .skills h3 {
+            text-align: center;
+            color: #2575fc;
+            margin-bottom: 20px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .skill-category h4 {
+            color: #2575fc;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2575fc;
+            padding-bottom: 5px;
+        }
+        
+        .skill-category ul {
+            list-style-type: none;
+        }
+        
+        .skill-category li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #ddd;
+        }
+        
+        .skill-category li:last-child {
+            border-bottom: none;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #2575fc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .back-link:hover {
+            background-color: #6a11cb;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        .social-links {
+            margin-top: 15px;
+        }
+        
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+        
+        .social-links a:hover {
+            color: #ff6b6b;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .detail-item {
+                flex-direction: column;
+            }
+            
+            .detail-label {
+                min-width: auto;
+                margin-bottom: 5px;
+            }
+            
+            .social-links-profile {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Harmoni Musik</h1>
+            <p>Portal berita dan informasi musik terkini</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="artikel1.html">Sejarah Musik Jazz</a></li>
+                <li><a href="artikel2.html">Perkembangan Musik Elektronik</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <div class="profile-header">
+            <h2>Profil</h2>
+            <p>Selamat datang di halaman profil saya</p>
+        </div>
+        
+        <div class="profile-content">
+            <img src="myfoto.jpg" alt="Profil Pembuat" class="profile-image">
+            
+            <div class="profile-info">
+                <h3>Rizky Manggala Putra</h3>
+            </div>
+            
+            <div class="profile-details">
+                <div class="detail-item">
+                    <span class="detail-label">Nama:</span>
+                   <span>Rizky Manggala Putra</span>
+                </div>
+                
+                <div class="detail-item">
+                    <span class="detail-label">Kelas:</span>
+                    <span>XI-PPLLG 2</span>
+                </div>
+                
+                <div class="detail-item">
+                    <span class="detail-label">NIS:</span>
+                    <span>1234567890</span>
+                </div>
+                
+                <div class="detail-item">
+                    <span class="detail-label">Sekolah:</span>
+                    <span>SMKN 1 SAYUNG</span>
+                </div>
+                
+                <div class="detail-item">
+                    <span class="detail-label">Email:</span>
+                    <span>rizkymanggalaputra01@gmail.com</span>
+                </div>
+            </div>
+            
+            <div class="bio">
+                <p>Halo! Saya Angga, seorang pelajar sekaligus penggemar musik.</p>
+                <p>Saya berharap website ini dapat menjadi sumber informasi yang bermanfaat bagi para pecinta musik di Indonesia.</p>
+            </div>
+            
+           
+            <a href="index.html" class="back-link">Kembali ke Beranda</a>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Harmoni Musik. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/rizky_manggala_putra?igsh=MXRpMmVqaW5obXVxcA==">Instagram</a>
+                <a href="https://youtu.be/n2x-VJNAxq8?si=4VNubPjaSDoUiCIC">YouTube</a>
+                <a href="https://open.spotify.com/playlist/37i9dQZEVXcPzgWbsJewKf?si=TYcpiVctSROvjzy1Cvpstg">Spotify</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

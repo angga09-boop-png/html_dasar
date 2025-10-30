@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmoni Musik - Portal Berita Musik Terkini</title>
+    <style>
+        /* Gaya Umum */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 5px solid #ff6b6b;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #333;
+            padding: 15px 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #ff6b6b;
+        }
+        
+        main {
+            padding: 40px 0;
+        }
+        
+        .featured-articles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .article-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .article-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .article-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .article-content {
+            padding: 20px;
+        }
+        
+        .article-content h3 {
+            margin-bottom: 10px;
+            color: #2575fc;
+        }
+        
+        .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background-color: #2575fc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .read-more:hover {
+            background-color: #6a11cb;
+        }
+        
+        .about {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about h2 {
+            color: #2575fc;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #2575fc;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        .social-links {
+            margin-top: 15px;
+        }
+        
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+        
+        .social-links a:hover {
+            color: #ff6b6b;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Harmoni Musik</h1>
+            <p>Portal berita dan informasi musik terkini</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="artikel1.html">Sejarah Musik Jazz</a></li>
+                <li><a href="artikel2.html">Perkembangan Musik Elektronik</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section class="featured-articles">
+            <article class="article-card">
+                <a href="artikel1.html">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Sejarah Musik Jazz" class="article-image">
+                </a>
+                <div class="article-content">
+                    <h3>Sejarah Musik Jazz dan Perkembangannya</h3>
+                    <p>Jazz adalah genre musik yang berasal dari komunitas Afrika-Amerika di New Orleans, Amerika Serikat, pada akhir abad ke-19 dan awal abad ke-20...</p>
+                    <a href="artikel1.html" class="read-more">Baca Selengkapnya</a>
+                </div>
+            </article>
+            
+            <article class="article-card">
+                <a href="artikel2.html">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Perkembangan Musik Elektronik" class="article-image">
+                </a>
+                <div class="article-content">
+                    <h3>Perkembangan Musik Elektronik di Era Modern</h3>
+                    <p>Musik elektronik telah mengalami evolusi yang pesat sejak kemunculannya pada pertengahan abad ke-20. Dengan perkembangan teknologi...</p>
+                    <a href="artikel2.html" class="read-more">Baca Selengkapnya</a>
+                </div>
+            </article>
+        </section>
+        
+        <section class="about">
+            <h2>Tentang Kami</h2>
+            <div class="about-content">
+                <img src="myfoto.jpg" alt="Profil" class="profile-img">
+                <div>
+                    <p><strong>Harmoni Musik</strong> adalah portal berita dan informasi yang fokus pada dunia musik. Kami
+                         menyajikan artikel-artikel menarik seputar sejarah musik, perkembangan genre, review album, dan berita terkini tentang musisi dan industri musik.</p>
+                    <p>Dikelola oleh para penulis yang passionate tentang musik, kami berkomitmen untuk memberikan konten berkualitas bagi pecinta musik di Indonesia.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Harmoni Musik. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/rizky_manggala_putra?igsh=MXRpMmVqaW5obXVxcA==">Instagram</a>
+                <a href="https://youtu.be/n2x-VJNAxq8?si=4VNubPjaSDoUiCIC">YouTube</a>
+                <a href="https://open.spotify.com/playlist/37i9dQZEVXcPzgWbsJewKf?si=TYcpiVctSROvjzy1Cvpstg">Spotify</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
